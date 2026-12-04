@@ -1,0 +1,2 @@
+# Karunge-
+Stock predictions software 
