@@ -1,0 +1,9 @@
+[project]
+name = "quantmaster"
+version = "1.0.0"
+description = "Quant Master"
+requires-python = ">=3.11"
+dependencies = ["flet"]
+
+[tool.flet]
+product_name = "Quant Master"
